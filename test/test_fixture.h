@@ -1,4 +1,5 @@
 //   Copyright 2020-2024 PragmaTwice
+//   Modified in 2026 by pet74alex using AI tools (no copyright claimed on AI-generated code)
 //
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
